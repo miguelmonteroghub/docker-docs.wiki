@@ -3,7 +3,8 @@
 * An Image can have one or many layers as illustrated below. Each layer has its own file system. 
 ![](https://learning.oreilly.com/library/view/learn-docker-/9781788997027/assets/7f8b4c2b-6a02-44d2-96a7-405790368235.jpg)
 * Three ways of creating an Image:
-  1- Build a new container from an existing image and save the new changes into a new image.
-  2- Use a Dockerfile.
-  3- Import an image into your system from a tarball.
+1. Build a new container from an existing image and save the new changes into a new image.
+2. Use a Dockerfile. This is the prefer way of creating the image.
+3. Import an image into your system from a tarball.
+ 
   
