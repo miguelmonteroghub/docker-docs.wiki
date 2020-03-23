@@ -31,3 +31,4 @@
     * COPY --from=build /app/bin/hello /app/hello
     * CMD /app/hello
   * **Build the image:** docker image build -t hello-world-small .
+  * **Note the following:** 
