@@ -17,7 +17,7 @@
      * FROM alpine:latest
      * ENTRYPOINT ["ping"]
      * CMD ["8.8.8.8", "-c", "3"]
-     * The above then results in this call when the container runs: ping 8.8.8.8 -c 3
+     * The above then results in this call when the container runs: ping 8.8.8.8 -c 3. ENTRYPOINT defines the command and CMD defines the parameters of the command.
 
 
   
