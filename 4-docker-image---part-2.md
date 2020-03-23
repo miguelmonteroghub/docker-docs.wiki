@@ -12,7 +12,12 @@
  3. The **RUN** command is used to create a directory
  4. The **WORKDIR** defines the context or folder used when the container runs.
  5. The **COPY** command will copy the file to the /app directory.
- 6. The **CMD** command tells docker how to start the process inside the container.
+ 6. The **CMD** command tells docker how to start the process inside the container. You can also use a combination of
+   CMD and ENTRYPOINT as below:
+     * FROM alpine:latest
+     * ENTRYPOINT ["ping"]
+     * CMD ["8.8.8.8", "-c", "3"]
+     * The above then results in this call when the container runs: ping 8.8.8.8 -c 3
 
 
   
