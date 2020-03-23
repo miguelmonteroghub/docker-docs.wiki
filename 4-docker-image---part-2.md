@@ -6,6 +6,10 @@
   * COPY ./requirements.txt /app/
   * RUN pip install -r requirements.txt
   * CMD ["python", "main.py"]
-* The above Dockerfile has six lines. Each line in the file has a layer in the resulting image. The FROM is your base layer and is always the lower layer in the stack.
+* **Note the following about the above Dockerfile:**
+ 1. The Dockerfile has 6 lines and each line has a layer in the resulting image.
+ 2. The **FROM** is your base layer and is always the lower layer in the stack.
+ 3. 
+
   
   
