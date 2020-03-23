@@ -10,6 +10,6 @@
 2. Use a Dockerfile. This is the prefer way of creating the image.
 3. Import an image into your system from a tarball.
 * **View Image Layers**
-  docker image history alpine
+  * docker image history alpine
  
   
