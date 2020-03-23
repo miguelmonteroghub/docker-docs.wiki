@@ -19,4 +19,15 @@
     2. The image size is too big because it has the tools to compile and link the application from the source code.
     3. It is better to have only the resulting binary in the image and exclude the SDK.
 * Multistage Dockerfile
-  * Building a multistage Dockerfile allows you to build small images.
+  * Building a multistage Dockerfile allows you to build small images.  See improved Dockerfile below:
+    * FROM alpine:3.7 AS build
+    * RUN apk update && apk add --update alpine-sdk
+    * RUN mkdir /app
+    * WORKDIR /app
+    * COPY . /app
+    * RUN mkdir bin
+    * RUN gcc hello.c -o bin/hello
+    * FROM alpine:3.7
+    * COPY --from=build /app/bin/hello /app/hello
+    * CMD /app/hello
+  * **Build the image:** docker image build -t hello-world-small .
