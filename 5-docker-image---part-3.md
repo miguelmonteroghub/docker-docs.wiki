@@ -34,3 +34,4 @@
   * **Note the following:** 
     1. The Dockerfile is broken down into two stages. The first stage uses a build alias to only compile the application.
     2. The second stage then uses the same base image alpine:3.7, without installing the SDK. It only copies the binary from the build stage, using the --from parameter, into this final image.
+    3. The approach results in building a small image.
