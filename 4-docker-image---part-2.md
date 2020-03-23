@@ -7,9 +7,12 @@
   * RUN pip install -r requirements.txt
   * CMD ["python", "main.py"]
 * **Note the following about the above Dockerfile:**
- 1. The Dockerfile has 6 lines and each line has a layer in the resulting image.
+ 1. The Dockerfile has 6 layers because each line represents a layer in the resulting image.
  2. The **FROM** is your base layer and is always the lower layer in the stack.
- 3. 
+ 3. The **RUN** command is used to create a directory
+ 4. The **WORKDIR** defines the context or folder used when the container runs.
+ 5. The **COPY** command will copy the file to the /app directory.
+
 
   
   
