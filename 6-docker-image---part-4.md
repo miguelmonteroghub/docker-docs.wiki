@@ -2,7 +2,7 @@
 * Use a .dockerignore file.
 * Avoid installing unnecessary packages into the file system of the image.
 * Use multistage builds to keep the image small. The image should contain the absolute minimum needed to run your application.
-* Try to keep the number of layers that make up your image small. Remember that each line that starts with a keyword, such as FROM, COPY, or RUN, creates a new layer inside the image. The following lines generate 3 layers:
+* Try to reduce the number of layers to keep your image small. Each line that starts with FROM, COPY, or RUN, creates a new layer inside the image. The following lines generate 3 layers:
   * RUN apt-get update
   * RUN apt-get install -y ca-certificates
   * RUN rm -rf /var/lib/apt/lists/*
