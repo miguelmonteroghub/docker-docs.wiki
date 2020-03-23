@@ -9,8 +9,8 @@
    * -i = interactive. t = attach a terminal to the screen
 2. Use a Dockerfile. This is the prefer way of creating the image.
 3. Import an image into your system from a tarball.
-   * Example 1: docker image load -i ./backup/my-alpine.tar
-   * Example 2: docker image save -o ./backup/my-alpine.tar my-alpine
+   * **Example 1:** docker image load -i ./backup/my-alpine.tar
+   * **Example 2:** docker image save -o ./backup/my-alpine.tar my-alpine
 * **View Image Layers**
    * docker image history alpine
  
