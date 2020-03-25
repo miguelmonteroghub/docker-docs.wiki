@@ -15,3 +15,4 @@
   3. Reduce the memory needed to load the image.
    
 * Containers are ephemeral because they can be stopped and destroyed. That means, a new container must be built with minimum configuration. So, try to minimize the time that is needed to initialize or terminate the application running inside a container. 
+
