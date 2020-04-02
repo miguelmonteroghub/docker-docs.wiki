@@ -18,7 +18,7 @@
     1. The image size = 178 MB. That is too big for an application that only prints Hello, world to the console.
     2. The image size is too big because it has the tools to compile and link the application from the source code.
     3. It is better to have only the resulting binary in the image and exclude the SDK.
-* Multistage Dockerfile
+* **Multistage Dockerfile**
   * Building a multistage Dockerfile allows you to build small images.  See improved Dockerfile below:
     * FROM alpine:3.7 AS build
     * RUN apk update && apk add --update alpine-sdk
