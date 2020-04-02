@@ -2,6 +2,11 @@
 * Download Image
   * docker image pull nginx
 * Build Image
+  * Use sample file below:
+    * FROM nginx
+    * ENV nginx_html_content_destination /usr/share/nginx/html
+    * VOLUME ${nginx_html_content_destination}
+    * COPY hello.html ${nginx_html_content_destination}
   * **Example:** docker image build –t nginx-sample:0.1 .
   * -t = tag name. The period at the end means the current working directory where docker will find the Dockerfile.
   * The process above builds the image only locally
