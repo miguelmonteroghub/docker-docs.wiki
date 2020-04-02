@@ -1,6 +1,6 @@
 **Image Commands:**
 * Download Image
-  * docker image pull node
+  * docker image pull nginx
 * Build Image
   * **Example:** docker image build –t nginx-sample:0.1 .
   * -t = tag name. The period at the end means the current working directory where docker will find the Dockerfile.
