@@ -11,7 +11,7 @@
   * -t = tag name. The period at the end means the current working directory where docker will find the Dockerfile.
   * The process above builds the image only locally
 * Promote Image to public registry:
-  1. docker login -u mmontero2006 -p <my secret password>
+  1. docker login -u mmontero2006 -p ****
   2. Tag Image:
    * docker tag 7e7ca88a3eb1 mmontero2006/nginx-sample:1.0
   3. Push Image to Docker Hub:
